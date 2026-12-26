@@ -17,9 +17,10 @@ jobs:
         run: |
           node --version
           npm --version    
+          ls -al
 
       - name: Install dependencies 
-        run: npm ci
-        
+        run: npm ci --version
+
       - name: Run tests
         run: npm test
