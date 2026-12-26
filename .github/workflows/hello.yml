@@ -19,7 +19,3 @@ jobs:
           npm --version    
           ls -al
 
-      - name: Verify Node and npm
-        run: |
-          node --version
-          npm --version
